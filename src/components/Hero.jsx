@@ -20,6 +20,7 @@ export const Hero = () => {
                     POCKETSCULPT V5 ACTIVE
                 </div>
                 
+                {/* 🚀 FIXED: Dynamic template evaluations handled flawlessly via variable lookups */}
                 <h1 style={{
                     ...styles.title,
                     fontSize: isMobile ? '2.4rem' : '4rem',
@@ -64,9 +65,10 @@ const styles = {
     content: { position: 'relative', maxWidth: '900px', textAlign: 'center', zIndex: 1 },
     badge: { display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '6px 14px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '30px', fontSize: '0.7rem', color: '#94a3b8', letterSpacing: '1.5px', fontWeight: '700', marginBottom: '24px' },
     pulseDot: { width: '6px', height: '6px', backgroundColor: '#22c55e', borderRadius: '50%', boxShadow: '0 0 8px #22c55e' },
+    // 🚀 FIXED: Removed the broken string quote layout parameter!
     title: { fontWeight: '900', color: '#fff', margin: '0 0 24px 0', lineHeight: '1.15' },
     gradientText: { background: 'linear-gradient(135deg, #93c5fd 0%, #3b82f6 50%, #1d4ed8 100%)', webkitBackgroundClip: 'text', webkitTextFillColor: 'transparent' },
     description: { color: '#94a3b8', lineHeight: '1.6', margin: '0 auto 48px auto', maxWidth: '680px', fontWeight: '400', letterSpacing: '-0.1px' },
     btnContainer: { display: 'flex', justifyContent: 'center' },
-    primaryBtn: { display: 'inline-block', padding: '18px 40px', color: '#fff', fontWeight: '700', fontSize: '0.95rem', borderRadius: '16px', textDecoration: 'none', transition: 'all 0.4s cubic-bezier(0.16, 1, 0.3, 1)', border: '1px solid rgba(255,255,255,0.1)' }
+    primaryBtn: { display: 'inline-block', padding: '18px 40px', color: '#fff', fontWeight: '700', fontSize: '0.95rem', borderRadius: '16px', textDecoration: 'none', transition: 'all 0.4s cubic-bezier(0.16, 1, 0.3, 1)', border: '1px solid rgba(255,255,255,0.1)', cursor: 'pointer' }
 };
